@@ -15,8 +15,8 @@
 | column name | data type | details |
 | :---         |     :---:      |          ---: |
 |id   | integer    | not null, primary key    |
-|category_id | integer | not null, foreign key |
-| organizer_id | integer | not null, foreign key for user |
+|category_id | integer | not null, foreign key, indexed |
+| organizer_id | integer | not null, foreign key for user, indexed |
 | name | string       | not null     |
 | description | text | not null |
 |location | string | not null | 
@@ -37,6 +37,6 @@
 # Attendants 
 | column name | data type | details |
 | :---         |     :---:      |          ---: |
-| id  | integer    | not null, primary key   |
-| user_id     | integer      | not_null, foreign key     |
-| event_id | integer | not_null, foreign key | 
+| id  | integer    | not null, primary key  |
+| user_id     | integer      | not_null, foreign key, indexed     |
+| event_id | integer | not_null, foreign key, indexed | 
