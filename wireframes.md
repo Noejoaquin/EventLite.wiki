@@ -1,7 +1,7 @@
 #Wireframes  
 
 ## Session Form/View A 
-[[/images/Session_Form_View_A.png]]
+[[/images/Session_Form_View_A_.png]]
 
 ## Session Form/View B1   
 [[/images/Session_Form_View_B1.png]]
@@ -10,7 +10,7 @@
 [[/images/Session_Form_view_B2.png]]
 
 ## Dashboard//Landing 
-[[/images/Dashboard_landing_Page.png]]
+[[/images/Dashboard_Landing_Page.png]]
  
 ## Browse Events Page 
 [[/images/Browse_Events.png]]  
