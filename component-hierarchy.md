@@ -29,7 +29,8 @@ Note: All other components will be rendered inside Main Page
     * Nested Containers Available on Click: 
          * UpcomingEventIndexContainer + UpcomingEventIndex 
          * SavedEventIndexContainer + SavedEventIndex 
-             * Component:
+             * Component:  
+
                    * SavedEventIndexItem
          * PastEventIndexContainer + PastEventIndex 
          * LiveEventIndexContainer + LiveEventIndex 
