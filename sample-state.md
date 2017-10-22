@@ -62,4 +62,3 @@
     loading: true/false
   }
 }
-
