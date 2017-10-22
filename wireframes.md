@@ -1,1 +1,1 @@
-[[/images/Browse_Events]]
+[[/images/Browse_Events.png]]
