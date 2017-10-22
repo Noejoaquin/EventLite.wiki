@@ -51,7 +51,7 @@
         users_live_events: [43,54,87], // event ids 
         users_past_live_events: [55,90,97] // event ids 
       }
-    }
+    
   },
   errors : {
     login: ["Incorrect username/password combination"],
