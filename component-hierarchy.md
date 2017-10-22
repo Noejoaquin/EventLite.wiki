@@ -10,6 +10,6 @@
 # NavBar  
 * NavBar  
    * Components  
-      * SessionButtonsContainer
+      * SessionButtonsContainer + SessionButtons
 
 
