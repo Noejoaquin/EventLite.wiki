@@ -11,3 +11,32 @@
 |created_at | datetime | not null | 
 |updated_at | datetime | not null |
  
+# Events 
+| column name | data type | details |
+| :---         |     :---:      |          ---: |
+|id   | integer    | not null, primary key    |
+|category_id | integer | not null, foreign key |
+| organizer_id | integer | not null, foreign key for user |
+| name | string       | not null     |
+| description | text | not null |
+|location | string | not null | 
+|event_picture | string | optional true | 
+| ticket_type | string | not null | 
+|price | integer | optional true | 
+| start_date | string | not null | 
+| start_time | string | not null |
+| end_date | string | not null | 
+|end_time | string | not null | 
+
+# Categories 
+| column name | data type | details |
+| :---         |     :---:      |          ---: |
+| id  | integer     | not null, primary key    |
+| name     | string      | not null      |
+
+# Attendants 
+| column name | data type | details |
+| :---         |     :---:      |          ---: |
+| id  | integer    | not null, primary key   |
+| user_id     | integer      | not_null, foreign key     |
+| event_id | integer | not_null, foreign key | 
