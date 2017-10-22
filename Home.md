@@ -1,8 +1,8 @@
-Welcome to the PartyGratis wiki!
+Welcome to the EventLite wiki!
 
-# PartyGratis Proposal   
+# EventLite Proposal   
 
-[PartyGratis Heroku]() (this link does not work yet)  
+[EventLite Heroku]() (this link does not work yet)  
 
 + [MVP list](mvp-list)  
 + [Schema](schema)  
