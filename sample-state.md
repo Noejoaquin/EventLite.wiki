@@ -15,7 +15,8 @@
             category: 'Community',
             ticket_type: 'free',
             price: '0.00',
-            img_url: 'http...'
+            img_url: 'http...',
+            attendees: [12,34,56] // user_ids 
           },
           2: {
             id: 2,
@@ -30,7 +31,8 @@
             category: 'Other',
             ticket_type: 'Paid',
             price: '40.00',
-            img_url: 'http...'
+            img_url: 'http...',
+            attendees: [1,2,3,4,5] // user_ids//
           }
         },
         users: {  
@@ -43,7 +45,7 @@
             upcoming_event: [3,6], // event ids
             past_event: [12,34,26], // event ids
             current_users_live_events: [7,8,90],
-            current_user_past_live_events: [24,33,62
+            current_user_past_live_events: [24,33,62]
           },
           2: {
             first_name: 'Allison,
