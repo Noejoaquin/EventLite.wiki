@@ -36,7 +36,16 @@
           }
         },
         users: {  
-          1: {
+          2: {
+            first_name: 'Allison,
+            last_name: 'Micheals',
+            users_live_events: [43,54,87], // event ids 
+            users_past_live_events: [55,90,97] // event ids 
+          }
+        }
+      },
+      session: {
+       1: {
             current_user_id: 11,
             email: 'rick@rick.com',
             first_name: 'Richard',
@@ -46,15 +55,8 @@
             past_event: [12,34,26], // event ids
             current_users_live_events: [7,8,90],
             current_user_past_live_events: [24,33,62]
-          },
-          2: {
-            first_name: 'Allison,
-            last_name: 'Micheals',
-            users_live_events: [43,54,87], // event ids 
-            users_past_live_events: [55,90,97] // event ids 
-          }
-        }
-      },
+         },
+      }
       errors : {
         login: ["Incorrect username/password combination"],
         registration_form: ['Cannot leave Credit Card Number Blank'],
