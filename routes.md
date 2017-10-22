@@ -27,10 +27,7 @@
 * /signin/login - if returning user 
 * /signin/signup - new user signup 
 * /internal-login - landing page  
-
 * /users/edit - allows user to edit profile 
-
-
 * /events - event index 
 * /events/category - index of events filtered by category 
 * /events/new - form to create an event 
