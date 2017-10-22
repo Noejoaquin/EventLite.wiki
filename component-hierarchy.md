@@ -15,6 +15,9 @@
 
 Note: All other components will be rendered inside Main Page   
 
+# Events 
+
+* LandingPageContainer + EventIndex 
 
 
 
