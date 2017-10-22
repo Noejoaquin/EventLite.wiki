@@ -9,6 +9,10 @@ EventLite, an Eventbrite clone, is an event planning platform which allows users
 ### 3. Hosting on Heroku  
 
 ### 4. Events 
+* Users can create, view (index and show), as well as edit events 
+* Adequate styling 
+* Smooth, bug-free navigation 
+* Appropriate amount of seeds to demonstrate the feature 
      
 
 
