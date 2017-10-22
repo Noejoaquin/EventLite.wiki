@@ -10,6 +10,11 @@
 # NavBar  
 * NavBar  
    * Components  
-      * SessionButtonsContainer + SessionButtons
+      * SessionButtonsContainer + SessionButtons  
+          * State: session   
+
+Note: All other components will be rendered inside Main Page   
+
+
 
 
