@@ -25,7 +25,7 @@ Note: All other components will be rendered inside Main Page
            * State: events[:id], ui  
 
 * ProfilePageContainer
-    * Route: /#/users/id   
+    * Route: /#/users/:userId   
     * Nested Containers Available on Click: 
          * UpcomingEventIndexContainer + UpcomingEventIndex 
          * SavedEventIndexContainer + SavedEventIndex 
@@ -36,3 +36,17 @@ Note: All other components will be rendered inside Main Page
          * PastLiveEventIndexContainer + PastLiveEventIndexContainer 
          *State for the Above: events[id], ui 
 
+* EventShowContainer + EventShow  
+   * Route: /#/events/:eventsId  
+   * State: event, ui   
+
+* EventRegistrationFormContainer + EventRegistrationForm  
+   * Route: /#/events/:eventId/register 
+   * State: event, user, ui 
+
+* BrowseEventIndexContainer + EventIndex 
+   * Route: /#/events 
+   * State: event, ui 
+
+
+  
