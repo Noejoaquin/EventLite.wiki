@@ -30,6 +30,7 @@
 * /users/id - user profile page 
 * /users/edit - allows user to edit profile 
 * /events - event index 
+* /events/id - event show page
 * /events/category - index of events filtered by category 
 * /events/new - form to create an event 
 * /events/:id/edit - form to update event (accessible only by the event's organizer)
