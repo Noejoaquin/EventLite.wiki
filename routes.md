@@ -27,12 +27,11 @@
 * /signin/login - if returning user 
 * /signin/signup - new user signup 
 * /internal-login - landing page  
-* /users/id - user profile page 
-* /users/edit - allows user to edit profile 
+* /users/userId - user profile page 
+* /users/userId/edit - allows user to edit profile 
 * /events - event index 
-* /events/id - event show page
-* /events/id/register - registration form for that event 
-* /events/category - index of events filtered by category 
+* /events/eventId - event show page
+* /events/eventId/register - registration form for that event 
 * /events/new - form to create an event 
-* /events/:id/edit - form to update event (accessible only by the event's organizer)
+* /events/eventId/edit - form to update event (accessible only by the event's organizer)
 
