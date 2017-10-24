@@ -7,7 +7,7 @@
 
 ### Users 
 * POST /api/users - sign up 
-* GET /api/users - means to retrieve a user's events 
+* GET /api/users/:id - means to retrieve a user's events 
 
 
 ### Session  
@@ -19,8 +19,8 @@
 * GET /api/events/:id - will return a specific event 
 * POST /api/events - will create an event 
 * PATCH /api/events/:id - will update an events information(only the events organizer will be able to access this route)
-* POST /api/events/:id/user/:id - will update that events list of attending user_ids
-* DELETE /api/events/:id/user/:id - will delete thats user's id from event's list of attendees 
+* POST /api/events/:id/attend - will update that events list of attending user_ids
+* DELETE /api/events/:id/unattend - will delete thats user's id from event's list of attendees 
 
 ## Frontend Routes 
 * /login - modal for logging in 
