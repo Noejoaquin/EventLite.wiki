@@ -6,8 +6,9 @@
 | first_name     | string      | not null     |
 | last_name | string | not null | 
 |email | string | not null, indexed, unique|
-| profile_pic | string | optional true | 
+| profile_pic_url | text | optional true | 
 | password_digest | string | not null, indexed, unique | 
+|session_token| string | not null | 
 |created_at | datetime | not null | 
 |updated_at | datetime | not null |
  
