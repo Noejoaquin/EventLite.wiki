@@ -69,9 +69,7 @@
         } 
       },
       session: {
-       11: {
-            current_user_id: 11
-         },
+         current_user: 11  //current_user id
       }
       errors : {
         login: ["Incorrect username/password combination"],
