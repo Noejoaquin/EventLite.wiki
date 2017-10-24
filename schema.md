@@ -6,7 +6,7 @@
 | first_name     | string      | not null     |
 | last_name | string | not null | 
 |email | string | not null, indexed, unique|
-| profile_pic_url | text | optional true | 
+| image | attachment | optional true | 
 | password_digest | string | not null, indexed, unique | 
 |session_token| string | not null | 
 |created_at | datetime | not null | 
@@ -21,7 +21,7 @@
 | name | string       | not null     |
 | description | text | not null |
 |location | string | not null | 
-|event_picture | string | optional true | 
+|image | attachment | optional true | 
 | ticket_type | string | not null | 
 |price | integer | optional true | 
 |date_time| date_time | not null |
