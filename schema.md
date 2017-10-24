@@ -24,7 +24,8 @@
 |image | attachment | optional true | 
 | ticket_type | string | not null | 
 |price | integer | optional true | 
-|date_time| date_time | not null |
+|start_time| datetime | not null |
+|end_time | datetime | optional true |
 
 # Categories 
 | column name | data type | details |
@@ -32,7 +33,7 @@
 | id  | integer     | not null, primary key    |
 | name     | string      | not null      |
 
-# Attendants 
+# Attendances 
 | column name | data type | details |
 | :---         |     :---:      |          ---: |
 | id  | integer    | not null, primary key  |
