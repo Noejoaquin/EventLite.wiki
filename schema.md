@@ -24,10 +24,7 @@
 |event_picture | string | optional true | 
 | ticket_type | string | not null | 
 |price | integer | optional true | 
-| start_date | string | not null | 
-| start_time | string | not null |
-| end_date | string | not null | 
-|end_time | string | not null | 
+|date_time| date_time | not null |
 
 # Categories 
 | column name | data type | details |
