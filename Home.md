@@ -2,7 +2,7 @@ Welcome to the EventLite wiki!
 
 # EventLite Proposal   
 
-[EventLite Heroku]() (this link does not work yet)  
+[EventLite Heroku](https://eventlite.herokuapp.com/#/) (this link does not work yet)  
 
 + [MVP list](mvp-list)  
 + [Schema](schema)  
